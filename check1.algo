@@ -1,0 +1,31 @@
+ALGORITHM ecrire_phrase
+VAR
+    carractere: CHAR;
+    nbrc, nbrm, nbrv: INTEGER;
+ 
+BEGIN
+    nbrc := 0; 
+    nbrm := 0; 
+    nbrv := 0; 
+    ecrire ("Bonjour tout le monde"); 
+    lire ("carractere");
+    WHILE (carractere<>".") DO
+        nbrc := nbrc + 1;
+        //teste si la carractere est une voyelle
+        IF (carractere="a" or carractere="A" or carractere="e" or carractere="E"
+         or carractere= "i" or carractere="I" or carractere="o" or carractere="O" 
+         or carractere="u" or carractere="U" or carractere="y" or carractere="Y") THEN
+         nbrv := nbrv + 1; 
+        END_IF
+        IF (carractere=" ") THEN
+            nbrm := nbrm + 1; 
+        END_IF
+        lire ('carractere'); 
+    END_WHILE
+    ecrire("nombre de carractere"); 
+    nbrc; 
+    ecrire("nombre de mot");
+    nbrm;
+    ecrire("nombre de voyelle"); 
+    nbrv; 
+
